@@ -1,14 +1,14 @@
 
-```java
-如有需要修改本注脚,请联系阿里巴巴，
+```
+如有需要修改本注脚,请联系神州云海，
 
-© Alibaba Fastjson Develop Team
+© Smart Dynamics IwaaRosSDK Develop Team
 
-注明: 版权所有阿里巴巴,请注明版权所有者
+注明: 版权所有神州云海,请注明版权所有者
 
-If you need to amend this footnote, please contact Alibaba.
+If you need to amend this footnote, please contact Smart Dynamics.
 
-© Alibaba Fastjson Develop Team
+© Smart Dyanmics OsosSDK Develop Team
 
-Note: Copyright Alibaba, please indicate the copyright owner
+Note: Copyright Smart Dynamics, please indicate the copyright owner
 ```
