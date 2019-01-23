@@ -1,4 +1,14 @@
-​	  该模块是与主控板和舵机板的通信，控制机器人各个模块，主控板是机器人电池、运动、红外、充电过程、电源管理、超声波、超宽带的控制核心板，舵机板是机器人灯光、头部舵机、手臂舵控制核心板。IwaaRosSDK中对应的类是：RobotRosApi类，使用该模块之前，需要在Application中初始化：
+​	  该模块是与主控板和舵机板的通信，控制机器人各个模块。
+
+​	一、主控板
+
+​		主控板是机器人电池、运动、红外、充电过程、电源管理、超声波、超宽带的控制核心板。
+
+​        二、舵机板
+
+​		舵机板是机器人灯光、头部舵机、手臂舵控制核心板。
+
+​       IwaaRosSDK中对应的是RobotRosApi类，使用该模块之前，需要在Application中初始化：
 
 ```java
     //初始化RobotRosApi
@@ -65,7 +75,7 @@ void unregisterMainBroadStatusListener(@NonNull MainBroadStatusListener mbsListe
 
 ### 3、电池信息
 
-  电池信息类，包括电压、电流、电量、电池百分比，电源管理板异常信息、电机电压、电机电流。见 BatteryInfo类，详细请查阅javaDoc文档。可以通过queryBatteryInfo()主动查询或者registe、rBatterInfoListener()被动获取。
+  电池信息类，包括电压、电流、电量、电池百分比，电源管理板异常信息、电机电压、电机电流。见 BatteryInfo类，详细请查阅javaDoc文档。可以通过queryBatteryInfo()主动查询或者registerBatterInfoListener()被动获取。
 
 ```java
 /**
@@ -253,7 +263,7 @@ void updateMainBroadEnable(@NonNull MainBroadEnable mainBroadEnable);
 
 ### 11、UWB信息
 
-UWB信息，见UWBInfo类字段，详细请查阅javaDoc文档。
+UWB信息，见UWBInfo类字段，详细请查阅javaDoc文档。可以通过queryUWBInfo查询当前的UWBInfo，通过updateUWBInfo更新UWBInfo信息。
 
 ```java
 /**
@@ -273,7 +283,7 @@ void updateUWBInfo(@NonNull UWBInfo uwbInfo);
 
 ### 12、主控板RTC时间
 
-查询主控板RTC时间，对应MainBroadRTC，包含有当前时间的时分秒，定时开机的时分字段。详细请查阅javado文档。
+查询主控板RTC时间，对应MainBroadRTC，包含有当前时间的时分秒，定时开机的时分字段。详细请查阅javaDo文档。可以通过queryMainBroadRTC()获取当前的RTC时间类，通过updateMainBroadRTC()更新。
 
 ```java
 /**
@@ -292,23 +302,45 @@ MainBroadRTC queryMainBroadRTC();
 void updateMainBroadRTC(@NonNull MainBroadRTC mainBroadRTC);
 ```
 
-### 13、呼吸灯
+### 13、关闭机器人系统
+
+​	关闭机器人系统，主控板会在60s之后，切断所有电源。在shutdownRobotSystem()返回为true的时候，安卓客户端，可以调用关闭安卓系统接口。见【安卓系统新增API】
+
+```java
+/**
+ * 关闭机器人系统
+ * 主控板会延迟60s后切断所有的电源。
+ *
+ * @return true 表示关闭成功，false表示关闭失败
+ */
+boolean shutdownRobotSystem();
+```
+
+
+
+### 14、呼吸灯
 
 四代客服呼吸灯改为双耳上，可以随意RGB值控制灯光颜色，如下：
 
 ```java
 /**
  * LED呼吸灯开关
+ *
+ * @param onOff true 表示打开，false表示关闭
  */
 void ledSetOnOff(boolean onOff);
 
-/**
- * LED呼吸灯设置RGB值
- */
-void ledSetColor(int r, int g, int b);
+ /**
+  * LED呼吸灯设置RGB值
+  *
+  * @param r red值，(0-255)
+  * @param g green值，(0-255)
+  * @param b blue值，(0-255)
+  */
+ void ledSetColor(int r, int g, int b);
 ```
 
-### 14、头部信息和运动
+### 15、头部信息和运动
 
 获取头部信息，需要根据queryHeadInfo()主动获取，见类HeadInfo，包含头部当前的角度、电机电流及其各种状态，详细见javaDoc文档。头部运动调用turnhead()，具体见如下：
 
@@ -330,7 +362,7 @@ HeadInfo queryHeadInfo();
 void turnHead(int speed, int angle);
 ```
 
-### 15、手臂运动
+### 16、手臂信息和运动
 
 获取手臂信息，需要根据queryArmInfo()主动获取，见类ArmInfo，包含手臂当前的角度、运动速度及其各种状态，详细见javaDoc文档。左臂运动调用turnLeftArm()，右臂运动调用turnRghtArm()。若需要双臂同步运动，先要syncBothArms()设置双臂同步模式，再调用左臂turnLeftArm()运动。
 
@@ -366,18 +398,6 @@ void turnRightArm(int speed, int angle);
 void syncBothArms(@SyncArmMode int armSyncMode);
 ```
 
-### 16、关闭机器人系统
-
-```java
-/**
- * 关闭机器人系统
- * 主控板会延迟60s后切段所有的电源。
- *
- * @return true 表示关闭成功，false表示关闭失败
- */
-boolean shutdownRobotSystem();
-```
-
 ### 17、舵机板状态信息
 
 舵机板信息，对应RudderStatus类，包含舵机板各个信息，详细请查阅javaDoc文档。可以用queryRudderStatus()查询舵机板状态信息，也可以注册监听器，被动获取。详细方法如下:
@@ -406,7 +426,34 @@ void registerRudderStatusListener(@NonNull RudderStatusListener rudderStatusList
 void unregisterRudderStatusListener(@NonNull RudderStatusListener rudderStatusListener);
 ```
 
-### 17、MCU升级
+### 18、风扇和温度传感器
+
+​	舵机板上有温度传感器接口，可以读取当前温度传感器的值，设置和读取风扇的启动的阈值。
+
+```java
+/**
+ * 设置风扇温度阈值
+ *
+ * @param temp 风扇温度阈值
+ */
+void fanSetTempThreshold(int temp);
+
+/**
+ * 读取风扇温度阈值
+ *
+ * @return 风扇温度阈值
+ */
+int fanGetTempThreshold();
+
+/**
+ * 读取温度传感器的温度
+ *
+ * @return 传感器的温度
+ */
+int getCurrentSensorTemp();
+```
+
+### 19、MCU升级
 
 mcu升级，需要先指定升级的类型，详细见McuBinType类，类型有：左轮电机驱动板、右轮电机驱动板、
 
