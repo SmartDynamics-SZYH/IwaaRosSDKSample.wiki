@@ -2,10 +2,10 @@
 
 * [版本号](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
 * [主控板状态](http://onevcat.github.io/Kingfisher/)
-* [主控板状态](http://onevcat.github.io/Kingfisher/)
-* [主控板状态](http://onevcat.github.io/Kingfisher/)
-* [主控板状态](http://onevcat.github.io/Kingfisher/)
-* [主控板状态](http://onevcat.github.io/Kingfisher/)
+* [电池信息](http://onevcat.github.io/Kingfisher/)
+* [运动信息](http://onevcat.github.io/Kingfisher/)
+* [红外信息](http://onevcat.github.io/Kingfisher/)
+* [充电状态信息](http://onevcat.github.io/Kingfisher/)
 
 ## 机器人导航模块
 
