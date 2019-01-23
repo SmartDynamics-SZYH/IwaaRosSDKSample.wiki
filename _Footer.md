@@ -7,6 +7,6 @@
 
 If you need to amend this footnote, please contact Smart Dynamics.
 
-© Smart Dyanmics OsosSDK Develop Team
+© Smart Dyanmics IwaaROsSDK Develop Team
 
 > Note: Copyright Smart Dynamics, please indicate the copyright owner
