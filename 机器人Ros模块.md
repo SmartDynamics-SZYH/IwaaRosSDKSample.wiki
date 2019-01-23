@@ -1,6 +1,4 @@
-# 神州云海IwaaRosSDK机器人Ros模块
-
-​        该模块是与主控板和舵机板的通信，控制机器人各个模块，主控板是机器人电池、运动、红外、充电过程、电源管理、超声波、超宽带的控制核心板，舵机板是机器人灯光、头部舵机、手臂舵控制核心板。IwaaRosSDK中对应的类是：RobotRosApi类，使用该模块之前，需要在Application中初始化：
+​	  该模块是与主控板和舵机板的通信，控制机器人各个模块，主控板是机器人电池、运动、红外、充电过程、电源管理、超声波、超宽带的控制核心板，舵机板是机器人灯光、头部舵机、手臂舵控制核心板。IwaaRosSDK中对应的类是：RobotRosApi类，使用该模块之前，需要在Application中初始化：
 
 ```java
     //初始化RobotRosApi
@@ -378,6 +376,34 @@ void syncBothArms(@SyncArmMode int armSyncMode);
  * @return true 表示关闭成功，false表示关闭失败
  */
 boolean shutdownRobotSystem();
+```
+
+### 17、舵机板状态信息
+
+舵机板信息，对应RudderStatus类，包含舵机板各个信息，详细请查阅javaDoc文档。可以用queryRudderStatus()查询舵机板状态信息，也可以注册监听器，被动获取。详细方法如下:
+
+```java
+/**
+ * 查询舵机板状态信息
+ *
+ * @return 舵机板状态信息
+ * @see RudderStatus
+ */
+RudderStatus queryRudderStatus();
+
+/**
+ * 注册舵机板状态回调
+ *
+ * @param rudderStatusListener 舵机板监听器
+ */
+void registerRudderStatusListener(@NonNull RudderStatusListener rudderStatusListener);
+
+/**
+ * 反注册舵机板状态回调
+ *
+ * @param rudderStatusListener 舵机板监听器
+ */
+void unregisterRudderStatusListener(@NonNull RudderStatusListener rudderStatusListener);
 ```
 
 ### 17、MCU升级
