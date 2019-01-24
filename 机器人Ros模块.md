@@ -8,7 +8,7 @@
 
 ​		舵机板是机器人灯光、头部舵机、手臂舵控制核心板。
 
-​       IwaaRosSDK中对应的是RobotRosApi类，使用该模块之前，需要在Application中初始化：
+​      机器人ROS模块在IwaaRosSDK中对应的是RobotRosApi类，使用该模块之前，需要初始化，建议在Application子类中：
 
 ```java
     //初始化RobotRosApi
