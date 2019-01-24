@@ -20,8 +20,7 @@
 	IwaaRosSDK是以aar文件打包，名称如IwaaRosSDK-release-1.0.0.aar，集成步骤说明如下：
 
 1. 把aar文件 拷贝到 自己Android工程的app/libs目录下；  
-
-   . 在app/build.gradle中添加如下	 
+2.  在app/build.gradle中添加如下	 ；  
 
 ```groovy
 repositories {
@@ -47,7 +46,7 @@ dependencies {
 }
 ```
 
-2. 在AndroidManifest.xml中添加权限，如有则忽略 
+3. 在AndroidManifest.xml中添加权限，如有则忽略 
 
 ```xml
 <uses-permission android:name="android.permission.INTERNET"/>
