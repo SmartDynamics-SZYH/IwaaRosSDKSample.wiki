@@ -1,4 +1,4 @@
-## 一、概述
+## 概述
 
 ​	IwaaRosSDK适应于神州云海艾娃客服四代机器人（安卓系统为RK3288 Android5.1.1版本）。该SDK分为四大模块，分别如下：
 
@@ -13,7 +13,7 @@
 ​	四大模块，相互独立，不互相牵扯。
 
 
-## 二、集成说明
+## 集成说明
 
 ​	Android开发工具为Android Studio,不建议使用Eclipse集成。
 	IwaaRosSDK 适用Android SDK使用版本：4.4及以上。
