@@ -46,10 +46,24 @@
 
 ## 人脸识别模块
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [初始化](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#一初始化)
+* [人脸识别服务](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#二人脸识别服务)
+  - [开启服务](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#1开启服务)
+  - [结束服务](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#2结束服务)
+* [授权登录](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#三授权登录)
+* [底库管理](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#四底库管理)
+  * [获取所有用户列表](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#1获取所有用户列表)
+  * [创建用户](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#2创建用户)
+  * [获取用户信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#3获取用户信息)
+  * [更新用户信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#4更新用户信息)
+  * [删除用户](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#5删除用户)
+  * [上传识别地库图片](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#6上传识别地库图片)
+  * [上传头像](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#7上传头像)
+* [门禁管理](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#五门禁管理)
+  * [获取所有门禁信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#1获取所有门禁信息)
+  * [获取所有识别主机](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#2获取所有识别主机)
+* [Pad接口](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#六pad接口)
+* [静态识别](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#七静态识别)
 
 ## 六麦核心板模块
 
