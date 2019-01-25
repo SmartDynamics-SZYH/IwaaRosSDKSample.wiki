@@ -24,8 +24,25 @@
 
 ## 机器人导航模块
 
-* [What's new in Kingfisher 5](https://github.com/onevcat/Kingfisher/wiki/New-In-Kingfisher-5)
-* [5.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-5.0-Migration-Guide)
+* [连接和断开导航服务](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#1连接和断开导航服务)
+* [用户登录和心跳包](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#2用户登录和心跳包)
+* [运动操作](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#3运动操作)
+  - [遥控运动控制](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#1-遥控运动控制)
+  - [ 导航指定位置](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#2- 导航指定位置)
+  - [转动身体操作](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#3-转动身体操作)
+  - [运动指定距离](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#4-运动指定离)
+* [切换模式](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#4切换模式)
+* [地图方案操作（增删查）](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#5地图方案操作增删查)
+* [地图操作（增删改查）](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#6地图操作增删改查)
+* [配置操作](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#7配置操作)
+  - [设置充电桩](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#1-设置充电桩)
+  - [配置基站](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#2-配置基站)
+  - [设置电子围栏](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#3-设置电子围栏)
+  - [设置导航模式](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#4-设置导航模式)
+  - [设置导航避障距离](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#5-设置导航避障距离)
+  - [设置是否避障](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#6-设置是否避障)
+  - [激光导航位置校准](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#7-激光导航位置校准)
+  - [校时](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#8-校时)
 
 ## 人脸识别模块
 
