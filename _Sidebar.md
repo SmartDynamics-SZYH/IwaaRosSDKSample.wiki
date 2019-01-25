@@ -81,6 +81,8 @@
 
 ## 安卓系统新增API
 
-* [Cheat Sheet - v4](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet-v4)
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [关机重启](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统新增API#关机重启)
+* [假休眠](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统新增API#假休眠)
+* [静默安装卸载](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统新增API#静默安装卸载)
+* [显示或隐藏状态栏](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统新增API#显示或隐藏状态栏)
+* [固件升级](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统新增API#固件升级)

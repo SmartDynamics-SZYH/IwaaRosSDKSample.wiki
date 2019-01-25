@@ -6,30 +6,21 @@
 
 ##  关机重启
 
-### 关机
-
 ```java
+//关机
 xhApiManager.XHShutDown();
-```
-
-### 重启
-
-```java
+//重启
 xhApiManager.XHReboot();
 ```
 
 ##  假休眠
 
-### 设置关闭或者熄灭屏幕
-
 ```java
+//设置关闭或者熄灭屏幕
 //参数enable:true表示亮屏，false表示关屏
 xhApiManager.XHOpenOrCloseLCD(boolean enable);
-```
 
-### 设置关闭或开启声音
-
-```java
+//设置关闭或开启声音
 //参数enable:true表示静音模式,false正常模式
 //参数value:0板卡静音，1：关HDMI声音，2：全部静音。
 xhApiManager.XHAudioOpenOrClose(boolean enable,int value);
@@ -51,17 +42,13 @@ xhApiManager.XHAudioOpenOrClose(false, 0);
 
 ##  静默安装卸载
 
-### 静默安装
-
 ```java
+//静默安装
 //参数filePath: APK所在的完整路径，如“/mnt/sdcard/demo.apk”
 //参数pkgname : APK的包名
 xhApiManager.XHInstallOnBackground(String filePath,String pkgname);
-```
 
-### 静默卸载
-
-```java
+//静默卸载
 //参数pkgname : APK的包名
 xhApiManager.XHUninstallOnBackground(String pkgname);
 ```
