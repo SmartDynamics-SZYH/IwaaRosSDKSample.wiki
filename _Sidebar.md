@@ -73,8 +73,11 @@
 
 ## 六麦核心板模块
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
-* [Donate](https://opencollective.com/kingfisher#backer)
+* [初始化](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#初始化)
+* [版本号](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#版本号)
+* [唤醒角度](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#唤醒角度)
+* [增强麦拾音](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#增强麦拾音)
+* [设置唤醒开关](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#设置唤醒开关)
 
 ## 安卓系统新增API
 
