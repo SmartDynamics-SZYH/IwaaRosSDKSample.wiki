@@ -1,4 +1,6 @@
-## 机器人ROS模块
+
+
+## 	机器人ROS模块
 
 * [版本号](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#1版本号)
 * [主控板](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#2主控板状态)
@@ -63,7 +65,11 @@
   * [获取所有门禁信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#1获取所有门禁信息)
   * [获取所有识别主机](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#2获取所有识别主机)
 * [Pad接口](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#六pad接口)
+  * [Pad登录](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#1pad登录)
+  * [新增访客](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#2新增访客)
 * [静态识别](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#七静态识别)
+  * [1比N识别](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#11比n识别)
+  * [1比1识别](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#21比1认证)
 
 ## 六麦核心板模块
 
