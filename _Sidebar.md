@@ -28,7 +28,7 @@
 * [用户登录和心跳包](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#2用户登录和心跳包)
 * [运动操作](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#3运动操作)
   - [遥控运动控制](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#1-遥控运动控制)
-  - [导航指定距离](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#2-导航指定距离)
+  - [导航指定位置](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#2-导航指定位置)
   - [转动身体操作](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#3-转动身体操作)
   - [运动指定距离](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#4-运动指定距离)
 * [切换模式](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#4切换模式)
