@@ -69,7 +69,7 @@
   * [新增访客](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#2新增访客)
 * [静态识别](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#七静态识别)
   * [1比N识别](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#11比n识别)
-  * [1比1识别](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#21比1认证)
+  * [1比1认证](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/人脸识别模块#21比1认证)
 
 ## 六麦核心板模块
 
