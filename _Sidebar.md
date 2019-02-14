@@ -45,6 +45,7 @@
   - [设置是否避障](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#6-设置是否避障)
   - [激光导航位置校准](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#7-激光导航位置校准)
   - [校时](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#8-校时)
+  - [外设模块使能](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人导航模块#9-外设模块使能)
 
 ## 人脸识别模块
 
