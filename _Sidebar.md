@@ -80,6 +80,17 @@
 * [增强麦拾音](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#增强麦拾音)
 * [设置唤醒开关](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#设置唤醒开关)
 
+## 在线升级模块模块
+
+* [查询升级信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#初始化)
+* [连接升级服务器](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#版本号)
+* [断开升级服务器](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#唤醒角度)
+* [上报机器人版本信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#增强麦拾音)
+* [发送升级指令](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#设置唤醒开关)
+* [注册推送信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#设置唤醒开关)
+* [发送升级信息回应](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#设置唤醒开关)
+* [上报机器人升级状态信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#设置唤醒开关)
+
 ## 安卓系统新增API
 
 * [关机重启](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统新增API#关机重启)

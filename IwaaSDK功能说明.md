@@ -21,3 +21,7 @@
 
 ### [4.六麦核心板模块](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块)
 ​	 该模块是安卓与六麦核心板模块以IIC方式通信来处理麦相关业务。
+
+### [5.在线升级模块](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/在线升级模块)
+
+​	 该模块是用来处理在线升级业务。可以升级MCU各个模块和安卓系统，其中MCU各个模块升级需要机器人ROS模块MCU升级接口的配合完成，安卓系统升级需要安卓系统新增API模块配合。
