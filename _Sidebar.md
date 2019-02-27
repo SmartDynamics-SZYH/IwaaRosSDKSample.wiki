@@ -82,14 +82,13 @@
 
 ## 在线升级模块模块
 
-* [查询升级信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#初始化)
-* [连接升级服务器](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#版本号)
-* [断开升级服务器](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#唤醒角度)
-* [上报机器人版本信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#增强麦拾音)
-* [发送升级指令](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#设置唤醒开关)
-* [注册推送信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#设置唤醒开关)
-* [发送升级信息回应](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#设置唤醒开关)
-* [上报机器人升级状态信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/六麦核心板模块#设置唤醒开关)
+* [查询升级信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/在线升级模块#查询升级信息)
+* [连接和断开服务](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/在线升级模块#连接和断开服务)
+* [上报机器人版本信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/在线升级模块#上报机器人版本信息)
+* [发送升级指令](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/在线升级模块#发送升级指令)
+* [注册推送信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/在线升级模块#注册推送信息)
+* [发送升级信息回应](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/在线升级模块#发送升级信息回应)
+* [上报机器人升级状态信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/在线升级模块#上报机器人升级状态信息)
 
 ## 安卓系统新增API
 
