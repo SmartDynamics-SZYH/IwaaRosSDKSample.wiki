@@ -23,6 +23,10 @@
     * [舵机板状态信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#17舵机板状态信息)
     * [风扇和温度传感器](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#18舵机板状态信息)
 * [各个模块升级](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#19mcu升级)
+* [表情屏板](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#20表情屏板版本号)
+   * [版本号](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#20表情屏板版本号)
+   * [切换表情图片](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#21表情屏切换表情图片)
+   * [查询当前表情的ID](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#22表情屏查询当前表情的id)
 
 ## 机器人导航模块
 
