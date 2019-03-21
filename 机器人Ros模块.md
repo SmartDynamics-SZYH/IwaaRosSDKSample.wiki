@@ -1,4 +1,4 @@
-​	  该模块是与主控板和舵机板的通信，控制机器人各个模块。
+​	  该模块是与主控板、舵机板和表情屏板的通信，控制机器人各个模块。
 
 ​	一、主控板
 
@@ -7,6 +7,10 @@
 ​        二、舵机板
 
 ​		舵机板是机器人灯光、头部舵机、手臂舵控制核心板。
+
+​	三、表情屏板
+
+​               表情屏板是机器人的脸部表情的控制核心板
 
 ​      机器人ROS模块在IwaaRosSDK中对应的是RobotRosApi类，使用该模块之前，需要初始化，建议在Application子类中：
 
@@ -471,5 +475,33 @@ mcu升级，需要先指定升级的类型，详细见McuBinType类，类型有�
 void updateMcuByBinType(@McuBinType int binType, @NonNull String binPath, @NonNull McuUpdateListener mcuUpdateListener);
 ```
 
-​	
+### 20、表情屏板版本号
 
+```java
+/**
+ * 查询表情屏版本号
+ *
+ * @return 表情屏版本号
+ */
+String queryExpressionScreenVersion();
+```
+### 21、表情屏切换表情图片
+
+```java
+/**
+ * 切换表情屏图片
+ *
+ * @param index 图片id
+ */
+void changeExpressionPicture(int index);
+```
+### 22、表情屏查询当前表情的ID
+
+```java
+/**
+ * 查询当前表情的ID
+ *
+ * @return 当前表情的ID
+ */
+int queryExpressionPictureIndex();
+```
