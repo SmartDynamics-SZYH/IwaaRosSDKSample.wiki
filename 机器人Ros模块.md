@@ -485,15 +485,25 @@ void updateMcuByBinType(@McuBinType int binType, @NonNull String binPath, @NonNu
  */
 String queryExpressionScreenVersion();
 ```
-### 21、表情屏切换表情图片
+### 21、表情屏切换表情
 
 ```java
 /**
- * 切换表情屏图片
+ * 切换表情屏表情
  *
- * @param index 图片id
+ * @param expressionIndex 表情ID 取值范围[0,9]
+ *                        第一组表情：说话
+ *                        第二组表情：眨眼
+ *                        第三组表情：调皮
+ *                        第四组表情：爱心
+ *                        第五组表情：思考
+ *                        第六组表情：大笑
+ *                        第七组表情：奋斗
+ *                        第八组表情：小心眼
+ *                        第九组表情：充电
+ *                        第十组表情：导航
  */
-void changeExpressionPicture(int index);
+void changeExpression(int expressionIndex);
 ```
 ### 22、表情屏查询当前表情的ID
 
@@ -503,5 +513,5 @@ void changeExpressionPicture(int index);
  *
  * @return 当前表情的ID
  */
-int queryExpressionPictureIndex();
+int queryExpressionIndex();
 ```
