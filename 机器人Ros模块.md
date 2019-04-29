@@ -287,7 +287,7 @@ void updateUWBInfo(@NonNull UWBInfo uwbInfo);
 
 ### 12、主控板RTC时间
 
-查询主控板RTC时间，对应MainBroadRTC，包含有当前时间的时分秒，定时开机的时分字段。详细请查阅javaDo文档。可以通过queryMainBroadRTC()获取当前的RTC时间类，通过updateMainBroadRTC()更新。
+查询主控板RTC时间，对应MainBroadRTC，包含有当前时间的时分秒，定时开机的时分字段。详细请查阅javaDo文档。可以通过queryMainBroadRTC()获取当前的RTC时间类，通过updateMainBroadRTC()更新。注意：SDK必须每次初始化的时候，要同步下RTC给MCU，保证MCU时间与安卓板时间一致。
 
 ```java
 /**
@@ -308,7 +308,7 @@ void updateMainBroadRTC(@NonNull MainBroadRTC mainBroadRTC);
 
 ### 13、关闭机器人系统
 
-​	关闭机器人系统，主控板会在60s之后，切断所有电源。在shutdownRobotSystem()返回为true的时候，安卓客户端，可以调用关闭安卓系统接口。见【安卓系统新增API】
+​	关闭机器人系统，主控板会在30s之后，切断所有电源。在shutdownRobotSystem()返回为true的时候，安卓客户端，必须在30s之内调用关闭安卓系统接口提前关闭安卓板。见【安卓系统新增API】
 
 ```java
 /**
@@ -322,7 +322,23 @@ boolean shutdownRobotSystem();
 
 
 
-### 14、呼吸灯
+### 14、重启机器人系统
+
+​	关闭机器人系统，主控板会在30s之后，切断所有电源。在restartRobotSystem()返回为true的时候，安卓客户端，必须在30s之内调用关闭安卓系统接口提前关闭安卓板。见【安卓系统新增API】
+
+```java
+/**
+ * 重启机器人系统
+ * 主控板会延迟30s后切断所有的电源。
+ *
+ * @return true 表示重启成功，false表示重启失败
+ */
+boolean restartRobotSystem();
+```
+
+
+
+### 15、呼吸灯
 
 四代客服呼吸灯改为双耳上，可以随意RGB值控制灯光颜色，如下：
 
@@ -344,7 +360,7 @@ void ledSetOnOff(boolean onOff);
  void ledSetColor(int r, int g, int b);
 ```
 
-### 15、头部信息和运动
+### 16、头部信息和运动
 
 获取头部信息，需要根据queryHeadInfo()主动获取，见类HeadInfo，包含头部当前的角度、电机电流及其各种状态，详细见javaDoc文档。头部运动调用turnhead()，具体见如下：
 
@@ -366,7 +382,7 @@ HeadInfo queryHeadInfo();
 void turnHead(int speed, int angle);
 ```
 
-### 16、手臂信息和运动
+### 17、手臂信息和运动
 
 获取手臂信息，需要根据queryArmInfo()主动获取，见类ArmInfo，包含手臂当前的角度、运动速度及其各种状态，详细见javaDoc文档。左臂运动调用turnLeftArm()，右臂运动调用turnRghtArm()。若需要双臂同步运动，先要syncBothArms()设置双臂同步模式，再调用左臂turnLeftArm()运动。
 
@@ -402,7 +418,7 @@ void turnRightArm(int speed, int angle);
 void syncBothArms(@SyncArmMode int armSyncMode);
 ```
 
-### 17、舵机板状态信息
+### 18、舵机板状态信息
 
 舵机板信息，对应RudderStatus类，包含舵机板各个信息，详细请查阅javaDoc文档。可以用queryRudderStatus()查询舵机板状态信息，也可以注册监听器，被动获取。详细方法如下:
 
@@ -430,7 +446,7 @@ void registerRudderStatusListener(@NonNull RudderStatusListener rudderStatusList
 void unregisterRudderStatusListener(@NonNull RudderStatusListener rudderStatusListener);
 ```
 
-### 18、风扇和温度传感器
+### 19、风扇和温度传感器
 
 ​	舵机板上有温度传感器接口，可以读取当前温度传感器的值，设置和读取风扇的启动的阈值。
 
@@ -457,7 +473,7 @@ int fanGetTempThreshold();
 int getCurrentSensorTemp();
 ```
 
-### 19、MCU升级
+### 20、MCU升级
 
 mcu升级，需要先指定升级的类型，详细见McuBinType类，类型有：左轮电机驱动板、右轮电机驱动板、
 
@@ -477,7 +493,7 @@ mcu升级，需要先指定升级的类型，详细见McuBinType类，类型有�
 void updateMcuByBinType(@McuBinType int binType, @NonNull String binPath, @NonNull McuUpdateListener mcuUpdateListener);
 ```
 
-### 20、表情屏板版本号
+### 21、表情屏板版本号
 
 ```java
 /**
@@ -487,7 +503,7 @@ void updateMcuByBinType(@McuBinType int binType, @NonNull String binPath, @NonNu
  */
 String queryExpressionScreenVersion();
 ```
-### 21、表情屏切换表情
+### 22、表情屏切换表情
 
 ```java
 /**
@@ -507,7 +523,7 @@ String queryExpressionScreenVersion();
  */
 void changeExpression(int expressionIndex);
 ```
-### 22、表情屏查询当前表情的ID
+### 23、表情屏查询当前表情的ID
 
 ```java
 /**
