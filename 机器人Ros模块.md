@@ -551,7 +551,7 @@ void setLowBatteryAlarmPercent(int percent);
 int getLowBatteryAlarmPercent();
 ```
 
-### 24、写入配置信息确认
+### 25、写入配置信息确认
 
 ```java
 /**
