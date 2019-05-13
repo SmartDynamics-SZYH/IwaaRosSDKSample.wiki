@@ -555,11 +555,11 @@ int getLowBatteryAlarmPercent();
 
 ```java
 /**
- * 写入配置信息确认,从0x0E -- 0x1B寄存器，写入操作后，需要调用该方法。
+ *  写入配置信息确认。
+ * ！！！特别注意！！！
+ * RobotRosApi调用这个一下方法后，updateMainBroadEnable( ? );setUltrasoundScanIndex( ? );
+ * setUltrasoundBlindAreaDistances( ? );setLowBatteryAlarmPercent( ? );updateInfraredThreshold（?）;
+ * 必须需要调用该方法，否则无法修改。确认后，主控板在1秒之内完成重启。
  */
 void writeConfigConfirm();
 ```
-！！！特别注意！！！
-RobotRosApi调用这个一下方法后，updateMainBroadEnable( ? );setUltrasoundScanIndex( ? );
-setUltrasoundBlindAreaDistances( ? );setLowBatteryAlarmPercent( ? );updateInfraredThreshold（?）;
-需要调用RobotRosApi.get().writeConfigConfirm();必须要写入确认方法，否则无法修改。确认后，主控板在1秒之内完成重启。
