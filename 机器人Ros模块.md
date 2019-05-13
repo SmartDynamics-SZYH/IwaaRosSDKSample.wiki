@@ -559,6 +559,7 @@ int getLowBatteryAlarmPercent();
  */
 void writeConfigConfirm();
 ```
-！！！特别注意！！！：RobotRosApi调用这个一下方法后，updateMainBroadEnable( ? );setUltrasoundScanIndex( ? );
+！！！特别注意！！！
+RobotRosApi调用这个一下方法后，updateMainBroadEnable( ? );setUltrasoundScanIndex( ? );
 setUltrasoundBlindAreaDistances( ? );setLowBatteryAlarmPercent( ? );updateInfraredThreshold（?）;
 需要调用RobotRosApi.get().writeConfigConfirm();必须要写入确认方法，否则无法修改。确认后，主控板在1秒之内完成重启。
