@@ -533,3 +533,19 @@ void changeExpression(int expressionIndex);
  */
 int queryExpressionIndex();
 ```
+### 24、低电量报警电量百分比
+
+```java
+/**
+ * 设置低电量报警的百分比值。
+ *
+ * @param percent 百分比值（0--100）低于这个值时候，会强制关机。
+ */
+void setLowBatteryAlarmPercent(int percent);
+/**
+ * 获取低电量报警的百分比值
+ *
+ * @return 百分比值（0--100）低于这个值时候，会强制关机。
+ */
+int getLowBatteryAlarmPercent();
+```
