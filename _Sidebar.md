@@ -17,6 +17,7 @@
     * [主控板RTC时间](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#12主控板rtc时间)
     * [关闭机器人系统](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#13关闭机器人系统)
     * [重启机器人系统](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#14重启机器人系统)
+    * [低电量报警电量百分比](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#24低电量报警电量百分比)
 * [舵机板](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#15呼吸灯)
     * [呼吸灯](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#15呼吸灯)
     * [头部信息和运动](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#16头部信息和运动)
