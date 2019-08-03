@@ -1,4 +1,4 @@
-​	  该模块是与主控板、舵机板和表情屏板的通信，控制机器人各个模块。
+	  该模块是与主控板、舵机板和表情屏板的通信，控制机器人各个模块。
 
 ​	一、主控板
 
@@ -141,7 +141,7 @@ int[] queryInfraredThreshold();
  *
  * @param values 红外避障阈值
  */
-void updateInfraredThreshold(@NonNull int[] values);
+boolean updateInfraredThreshold(@NonNull int[] values);
 ```
 
 ### 6、充电状态信息
@@ -206,7 +206,7 @@ int[] queryUltrasoundValue();
    * @param ultrasoundIndex 超声波序号 ：0 - 11
    * @param scanIndex       超声波扫描通道序号：0-5
    */
- void setUltrasoundScanIndex(int ultrasoundIndex, int scanIndex);
+ boolean setUltrasoundScanIndex(int ultrasoundIndex, int scanIndex);
 
   /**
    * 查询超声波扫描序号
@@ -225,7 +225,7 @@ int[] queryUltrasoundValue();
  * @param ultrasoundIndex 超声波序号：0-11
  * @param distance        0-255 盲区大小,cm为单位
  */
-void setUltrasoundBlindAreaDistances(int ultrasoundIndex, int distance);
+boolean setUltrasoundBlindAreaDistances(int ultrasoundIndex, int distance);
 ```
 
 ### 9、控制车轮信息
@@ -262,7 +262,7 @@ MainBroadEnable queryMainBroadEnable();
  *
  * @param mainBroadEnable 主控板使能信息
  */
-void updateMainBroadEnable(@NonNull MainBroadEnable mainBroadEnable);
+boolean updateMainBroadEnable(@NonNull MainBroadEnable mainBroadEnable);
 ```
 
 ### 11、UWB信息
@@ -282,7 +282,7 @@ UWBInfo queryUWBInfo();
  *
  * @param uwbInfo UWBInfo实例
  */
-void updateUWBInfo(@NonNull UWBInfo uwbInfo);
+boolean updateUWBInfo(@NonNull UWBInfo uwbInfo);
 ```
 
 ### 12、主控板RTC时间
@@ -303,7 +303,7 @@ MainBroadRTC queryMainBroadRTC();
  *
  * @param mainBroadRTC MainBroadRTC实例
  */
-void updateMainBroadRTC(@NonNull MainBroadRTC mainBroadRTC);
+boolean updateMainBroadRTC(@NonNull MainBroadRTC mainBroadRTC);
 ```
 
 ### 13、关闭机器人系统
@@ -348,7 +348,7 @@ boolean restartRobotSystem();
  *
  * @param onOff true 表示打开，false表示关闭
  */
-void ledSetOnOff(boolean onOff);
+boolean ledSetOnOff(boolean onOff);
 
  /**
   * LED呼吸灯设置RGB值
@@ -357,7 +357,7 @@ void ledSetOnOff(boolean onOff);
   * @param g green值，(0-255)
   * @param b blue值，(0-255)
   */
- void ledSetColor(int r, int g, int b);
+ boolean ledSetColor(int r, int g, int b);
 ```
 
 ### 16、头部信息和运动
@@ -379,7 +379,7 @@ HeadInfo queryHeadInfo();
  * @param speed 默认速度5 r/min,取值范围（0-15）
  * @param angle 头部转到的角度（0-180，正前方为90度）
  */
-void turnHead(int speed, int angle);
+boolean turnHead(int speed, int angle);
 ```
 
 ### 17、手臂信息和运动
@@ -402,20 +402,20 @@ ArmInfo queryArmInfo(int type);
  * @param speed 默认速度 10 r/min,取值范围（0-10）
  * @param angle 手臂转动到的角度（120-360，垂直地面方向180度）
  */
-void turnLeftArm(int speed, int angle);
+boolean turnLeftArm(int speed, int angle);
 /**
  * 右臂转动
  *
  * @param speed 默认速度 10 r/min,取值范围（0-10）
  * @param angle 手臂转动到的角度（120-360，垂直地面方向180度）
  */
-void turnRightArm(int speed, int angle);
+boolean turnRightArm(int speed, int angle);
 /**
  * 双臂同步
  *
  * @param armSyncMode 同步默认
  */
-void syncBothArms(@SyncArmMode int armSyncMode);
+boolean syncBothArms(@SyncArmMode int armSyncMode);
 ```
 
 ### 18、舵机板状态信息
@@ -436,14 +436,14 @@ RudderStatus queryRudderStatus();
  *
  * @param rudderStatusListener 舵机板监听器
  */
-void registerRudderStatusListener(@NonNull RudderStatusListener rudderStatusListener);
+boolean registerRudderStatusListener(@NonNull RudderStatusListener rudderStatusListener);
 
 /**
  * 反注册舵机板状态回调
  *
  * @param rudderStatusListener 舵机板监听器
  */
-void unregisterRudderStatusListener(@NonNull RudderStatusListener rudderStatusListener);
+boolean unregisterRudderStatusListener(@NonNull RudderStatusListener rudderStatusListener);
 ```
 
 ### 19、风扇和温度传感器
@@ -456,21 +456,21 @@ void unregisterRudderStatusListener(@NonNull RudderStatusListener rudderStatusLi
  *
  * @param temp 风扇温度阈值
  */
-void fanSetTempThreshold(int temp);
+boolean fanSetTempThreshold(int temp);
 
 /**
  * 读取风扇温度阈值
  *
  * @return 风扇温度阈值
  */
-int fanGetTempThreshold();
+boolean fanGetTempThreshold();
 
 /**
  * 读取温度传感器的温度
  *
  * @return 传感器的温度
  */
-int getCurrentSensorTemp();
+boolean getCurrentSensorTemp();
 ```
 
 ### 20、MCU升级
@@ -541,7 +541,7 @@ int queryExpressionIndex();
  *
  * @param percent 百分比值（0--100）低于这个值时候，会强制关机。
  */
-void setLowBatteryAlarmPercent(int percent);
+boolean setLowBatteryAlarmPercent(int percent);
 
 /**
  * 获取低电量报警的百分比值
@@ -565,5 +565,5 @@ int getLowBatteryAlarmPercent();
  *    updateInfraredThreshold（?）;
  * 必须需要调用该方法，否则无法修改。确认后，主控板在1秒之内完成重启。
  */
-void writeConfigConfirm();
+boolean writeConfigConfirm();
 ```
