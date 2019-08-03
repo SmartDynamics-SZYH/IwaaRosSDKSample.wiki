@@ -7,9 +7,9 @@
 ##  关机重启
 
 ```java
-//关机
+//安卓系统关机
 RobotAndroidApi.get().androidShutdown();
-//重启
+//安卓系统重启
 RobotAndroidApi.get().androidReboot();
 ```
 
