@@ -1,7 +1,6 @@
-​	安卓系统新增的API，主要用于关机安卓系统、重启系统、静默安装APK、卸载App以及导航栏的隐藏和显示。兼容了RK3288和RK3399；
+​	安卓系统新增的API，主要用于关机安卓系统、重启系统、静默安装APK、卸载App以及导航栏的隐藏和显示。兼容了RK3288和RK3399；RK3399必须要初始化，RK3288可以不用。建议在Application子类中初始化。
 
 ```java
-	RK3399必须要初始化，RK3288可以不用。建议在Application子类中初始化。
 	RobotAndroidApi.get().init(Context context);
 ```
 
