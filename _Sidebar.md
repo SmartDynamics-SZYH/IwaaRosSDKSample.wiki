@@ -102,7 +102,7 @@
 * [发送升级信息回应](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/在线升级模块#发送升级信息回应)
 * [上报机器人升级状态信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/在线升级模块#上报机器人升级状态信息)
 
-## 安卓系统新增API
+## 安卓系统API
 
 * [关机重启](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统新增API#关机重启)
 * [假休眠](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统新增API#假休眠)

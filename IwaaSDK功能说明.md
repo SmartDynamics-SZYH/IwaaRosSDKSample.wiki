@@ -1,4 +1,4 @@
-​          IwaaRosSDK主要是用来控制机器人各个功能模块的API。
+          IwaaRosSDK主要是用来控制机器人各个功能模块的API。
 
 ***
 
@@ -25,3 +25,7 @@
 ### [5.在线升级模块](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/在线升级模块)
 
 ​	 该模块是用来处理在线升级业务。可以升级MCU各个模块和安卓系统，其中MCU各个模块升级需要机器人ROS模块MCU升级接口的配合完成，安卓系统升级需要安卓系统新增API模块配合。
+
+### [6.安卓系统API](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统API模块)
+
+​	 安卓系统新增的API，主要用于关机安卓系统、重启系统、静默安装APK、卸载App以及导航栏的隐藏和显示。兼容了RK3288和RK3399。
