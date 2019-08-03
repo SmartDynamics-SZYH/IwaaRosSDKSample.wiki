@@ -104,8 +104,7 @@
 
 ## 安卓系统API
 
-* [关机重启](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统新增API#关机重启)
-* [假休眠](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统新增API#假休眠)
-* [静默安装卸载](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统新增API#静默安装卸载)
-* [显示或隐藏状态栏](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统新增API#显示或隐藏状态栏)
-* [固件升级](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统新增API#固件升级)
+* [关机重启](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统API#关机重启)
+* [静默安装卸载](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统API#静默安装卸载)
+* [显示或隐藏状态栏](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统API#显示或隐藏状态栏)
+* [固件升级](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统API#固件升级)
