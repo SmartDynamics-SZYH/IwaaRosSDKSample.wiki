@@ -571,7 +571,7 @@ boolean writeConfigConfirm();
 ### 26、手臂电机参数
 
 ```java
-/**
+  /**
      * 参数保存到FLASH标志
      *
      * @return true表示写入成功，false表示写入失败
@@ -593,7 +593,8 @@ boolean writeConfigConfirm();
      * 查询手臂电机参数
      *
      * @param armType 电机类型 详细见ArmInfo LEFT 和 RIGHT；
-     * @return 手臂电机参数，长度4，依次是电机比例项、电机积分项、电机微分项和电机加减速度；
+     * @return 手臂电机参数，长度3，依次是电机比例项【范围：40--200】、
+     *         电机积分项【范围：1-50】和电机加减速度【范围：0-100】；
      */
     int[] queryArmPara(int armType);
 ```
