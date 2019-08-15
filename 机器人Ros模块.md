@@ -572,14 +572,14 @@ boolean writeConfigConfirm();
 
 ```java
   /**
-     * 参数保存到FLASH标志
+     * 参数保存到FLASH标志。
      *
      * @return true表示写入成功，false表示写入失败
      */
     boolean saveParaToRudderBroad();
 
     /**
-     * 更新手臂电机参数，更新成功之后需要调用saveParaToRudderBroad() 参数保存到FLASH标志
+     * 更新手臂电机参数，更新成功之后需要调用saveParaToRudderBroad() 参数保存到FLASH。
      *
      * @param armType 电机类型 详细见ArmInfo LEFT 和 RIGHT
      * @param armPara 手臂电机参数，长度3，依次是电机比例项、电机积分项和电机加减速度；
@@ -590,7 +590,7 @@ boolean writeConfigConfirm();
     boolean updateArmPara(int armType, int[] armPara);
 
     /**
-     * 查询手臂电机参数
+     * 查询手臂电机参数。
      *
      * @param armType 电机类型 详细见ArmInfo LEFT 和 RIGHT；
      * @return 手臂电机参数，长度3，依次是电机比例项【范围：40--200】、
