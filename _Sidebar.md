@@ -19,6 +19,7 @@
     * [重启机器人系统](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#14重启机器人系统)
     * [低电量报警电量百分比](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#24低电量报警电量百分比)
     * [写入配置信息确认](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#25写入配置信息确认)
+    * [手臂电机参数](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#26手臂电机参数)
 * [舵机板](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#15呼吸灯)
     * [呼吸灯](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#15呼吸灯)
     * [头部信息和运动](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/机器人Ros模块#16头部信息和运动)

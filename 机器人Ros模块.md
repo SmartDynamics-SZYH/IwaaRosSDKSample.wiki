@@ -571,7 +571,7 @@ boolean writeConfigConfirm();
 ### 26、手臂电机参数
 
 ```java
-	/**
+/**
      * 参数保存到FLASH标志
      *
      * @return true表示写入成功，false表示写入失败
