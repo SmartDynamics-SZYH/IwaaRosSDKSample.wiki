@@ -4,11 +4,11 @@
 
 ​		主控板是机器人电池、运动、红外、充电过程、电源管理、超声波、超宽带的控制核心板。
 
-​        二、舵机板
+   二、舵机板
 
 ​		舵机板是机器人灯光、头部舵机、手臂舵控制核心板。
 
-​	三、表情屏板
+   三、表情屏板
 
 ​               表情屏板是机器人的脸部表情的控制核心板
 
@@ -567,3 +567,34 @@ int getLowBatteryAlarmPercent();
  */
 boolean writeConfigConfirm();
 ```
+
+### 26、手臂电机参数
+
+```java
+	/**
+     * 参数保存到FLASH标志
+     *
+     * @return true表示写入成功，false表示写入失败
+     */
+    boolean saveParaToRudderBroad();
+
+    /**
+     * 更新手臂电机参数，更新成功之后需要调用saveParaToRudderBroad() 参数保存到FLASH标志
+     *
+     * @param armType 电机类型 详细见ArmInfo LEFT 和 RIGHT
+     * @param armPara 手臂电机参数，长度3，依次是电机比例项、电机积分项和电机加减速度；
+     *                电机比例项【范围：40--200】；
+     *                电机积分项【范围：1-50】；
+     * @return true表示更新成功，false表示更新失败。
+     */
+    boolean updateArmPara(int armType, int[] armPara);
+
+    /**
+     * 查询手臂电机参数
+     *
+     * @param armType 电机类型 详细见ArmInfo LEFT 和 RIGHT；
+     * @return 手臂电机参数，长度4，依次是电机比例项、电机积分项、电机微分项和电机加减速度；
+     */
+    int[] queryArmPara(int armType);
+```
+
