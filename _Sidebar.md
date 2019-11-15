@@ -109,3 +109,12 @@
 * [静默安装卸载](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统API#静默安装卸载)
 * [显示或隐藏状态栏](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统API#显示或隐藏状态栏)
 * [固件升级](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统API#固件升级)
+* ## 外设模块
+
+* [连接和断开](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/外设模块I#连接与断开)
+* [读取社保卡用户信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/外设模块#[读取社保卡用户信息)
+* [读取社保卡卡片信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/外设模块#读取社保卡卡片信息)
+* [打开金属键盘](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/外设模块#打开金属键盘)
+* [关闭金属键盘](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/外设模块#关闭金属键盘)
+* [金属键盘输入](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/外设模块#金属键盘输入)
+
