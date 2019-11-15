@@ -111,10 +111,10 @@
 * [固件升级](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/安卓系统API#固件升级)
 * ## 外设模块
 
-* [连接和断开](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/外设模块I#连接与断开)
-* [读取社保卡用户信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/外设模块#[读取社保卡用户信息)
-* [读取社保卡卡片信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/外设模块#读取社保卡卡片信息)
-* [打开金属键盘](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/外设模块#打开金属键盘)
-* [关闭金属键盘](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/外设模块#关闭金属键盘)
-* [金属键盘输入](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/外设模块#金属键盘输入)
+* [连接和断开](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/外设模块#1连接与断开)
+* [读取社保卡用户信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/2外设模块#读取社保卡用户信息)
+* [读取社保卡卡片信息](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/外设模块#3读取社保卡卡片信息)
+* [打开金属键盘](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/外设模块#4打开金属键盘)
+* [关闭金属键盘](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/外设模块#5关闭金属键盘)
+* [金属键盘输入](https://github.com/SmartDynamics-SZYH/IwaaRosSDKSample/wiki/外设模块#6金属键盘输入)
 
