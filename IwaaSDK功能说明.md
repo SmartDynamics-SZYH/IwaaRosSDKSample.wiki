@@ -34,14 +34,13 @@
 
 ​	 即金属键盘和社保卡模块，该模块挂载到一个Windows PC工控机上，安卓与Windows版本工控机网络通信，处理外设模块的业务。
 
-### 8.日志相关
+### [8.日志相关](null)
+SDK默认有日志输出，默认有保存日志到sdcard，路径：/sdcard/robotlog/您app包名/。保存时间7天。
+可以在调用RobotRosApi.get().init()方法后调用如下代码设置SDK log输出.
 
-        SDK默认有日志输出，默认有保存日志到sdcard，路径：/sdcard/robotlog/您app包名/。保存时间7天。
-        可以在调用RobotRosApi.get().init()方法后调用如下代码设置SDK log输出.
-
-        ```java
-               RLog.Config conf =  RLog.getConfig();
-               conf.setConsoleSwitch(true); //是否Logcat输出
-               conf.setLog2FileSwitch(true); //是否保存到文件
-        ```
+```java
+RLog.Config conf =  RLog.getConfig();
+conf.setConsoleSwitch(true); //是否Logcat输出
+conf.setLog2FileSwitch(true); //是否保存到文件
+```
 
