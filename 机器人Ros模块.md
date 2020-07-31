@@ -374,12 +374,19 @@ boolean ledSetOnOff(boolean onOff);
 HeadInfo queryHeadInfo();
 
 /**
- * 头部运动
+ * 头部运动,不能及时改变角度和方向,在转动过程中,调用改方法是不起效果的.
  *
  * @param speed 默认速度5 r/min,取值范围（0-15）
  * @param angle 头部转到的角度（0-180，正前方为90度）
  */
 boolean turnHead(int speed, int angle);
+
+/**
+* 头部转到指定角度,角度跟踪模式,用于运动过程中及时改变转动角度和速度.
+* angle 头部转到的角度（0-180度，正前方为90度）
+* @since SDK 1.0.6
+*/
+boolean turnHeadTracking(int speed,int angle);
 ```
 
 ### 17、手臂信息和运动
